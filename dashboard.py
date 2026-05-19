@@ -5,7 +5,7 @@ from processamento import limpar_dados
 
 st.set_page_config(page_title = 'Análise Pesquisa Nacional de Saúde - Violência ', layout = 'wide')
 # Primeira Função = define as config.basicas da aba do navegador.
-# Segunda Funçaõ = o nome que aparece eM cima da aba.
+# Segunda Funçaõ = o nome que aparece em cima da aba.
 # Terceira Função = faz com que o dashboard ocupe toda  a tela.
 
 st.title('🔴 Análise de Dados: Violência contra a Mulher 🔴')
